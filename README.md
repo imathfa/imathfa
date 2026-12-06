@@ -19,14 +19,19 @@ A Texas math publisher since 2016. We make free math worksheets, free math pract
 - [Teacher certification guides](https://mathfa.com/category/teacher-certification/) and [teacher certification lookup by state](https://mathfa.com/2026/10/24/teacher-certification-lookup/)
 - [Math books and practice resources](https://mathfa.com/books/), [STEM activities](https://mathfa.com/stem/) and [resources for honor students](https://mathfa.com/honor/)
 
-## Persian Bell
+## Persian Bell: Persian poetry and language
 
-[persianbell.com](https://www.persianbell.com/): Persian language and poetry
+[persianbell.com](https://www.persianbell.com/)
+
+- [A reader's guide to Rumi, Hafez and Saadi](https://imathfa.github.io/persian-poetry-guide/)
+- [Rumi's Masnavi](https://www.persianbell.com/rumis-masnavi/), [Hafiz Shirazi](https://www.persianbell.com/hafiz/) and [Saadi Shirazi](https://www.persianbell.com/saadi-shirazi/)
+- [Persian (Farsi) CEFR levels](https://www.persianbell.com/persian-cefr-levels/) and [how long it takes to learn Persian](https://www.persianbell.com/learning-persian/)
 
 ## Repositories
 
 - [imathfa.github.io](https://github.com/imathfa/imathfa.github.io): directory of the Mathfa state learning hubs
 - [MathResources-mathnotion](https://github.com/imathfa/MathResources-mathnotion): index of free math worksheets and practice tests
+- [persian-poetry-guide](https://github.com/imathfa/persian-poetry-guide): reader's guide to Persian poetry
 
 ## Find us
 
