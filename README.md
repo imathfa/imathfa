@@ -21,7 +21,7 @@ A Texas math publisher since 2016. We make free math worksheets, free math pract
 
 ## Persian Bell
 
-[persianbell.com](https://persianbell.com/): Persian language and poetry
+[persianbell.com](https://www.persianbell.com/): Persian language and poetry
 
 ## Repositories
 
